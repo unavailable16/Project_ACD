@@ -4,7 +4,7 @@ An experimental Assetto Corsa post-processing filter by DAN'S Lab, inspired by t
 
 ## Current version
 
-**Alpha v0.0.1** · Pure Gamma · Experimental
+**Alpha v0.0.2** · Pure Gamma · Experimental
 
 The first build includes exposure controls, adaptive color, tone mapping adjustments, bloom and glare, fog, sunlight rays and reflection settings. In-game testing is still pending.
 
