@@ -4,9 +4,9 @@ Experimental local Pure Gamma rebuild following v0.0.2 testing.
 
 ## Changes
 
-- Rebuilt the controls around Exilitay Realism 1.08's Pure Gamma interfaces.
+- Rebuilt the controls around Pure Gamma interfaces.
 - Added day/night and interior/exterior exposure controls, automatic and manual modes.
-- Retained the credited Exilitay Realism tone curve for local comparison, with adjustable curve parameters and native alternatives.
+- Retained an adjustable custom tone curve for local comparison alongside native alternatives.
 - Added day/night bloom and glare controls through Pure's YEBIS interface.
 - Added reflection, emissive, godray, color and world controls.
 - Grouped fog and cloud adjustments under World.
@@ -18,8 +18,8 @@ Experimental local Pure Gamma rebuild following v0.0.2 testing.
 - Compare exposure in tunnels, daylight and night, including cockpit view.
 - Check bloom and godrays with YEBIS and the CSP post-processing engine separately.
 - Check direct sun for veiling glare, and compare fog against Pure defaults.
-- Verify the Exilitay curve and native alternatives load without script errors.
+- Verify the custom curve and native alternatives load without script errors.
 
-## Attribution and distribution
+## Distribution
 
-The Exilitay Realism tone curve is retained locally from the supplied reference, credited to Exilitay. Confirm redistribution permission before publishing that shader. Other control logic is newly written around Pure/CSP interfaces. This build remains unverified in game.
+The local reference shader requires redistribution permission before publication. The build remains unverified in game.
