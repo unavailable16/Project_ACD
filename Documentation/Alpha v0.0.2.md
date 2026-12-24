@@ -14,4 +14,4 @@ Experimental Pure Gamma revision following Alpha v0.0.1 feedback.
 
 ## Testing
 
-Not yet verified in Assetto Corsa. Check script loading, tone curves, saturation, bloom and godrays with CSP and YEBIS. Compare tunnel transitions and direct sunlight against Alpha v0.0.1. The blended curve is an experimental GT-inspired approximation.
+Not yet verified in Assetto Corsa. Check script loading, tone curves, saturation, bloom and godrays with YEBIS and CSP. Compare tunnel transitions and direct sunlight against Alpha v0.0.1. The blended curve is an experimental GT-inspired approximation.
